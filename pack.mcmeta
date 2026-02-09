@@ -1,0 +1,12 @@
+{
+    "pack": {
+        "description": [
+            {"text": "每死5次嘲讽玩家\n", "color": "gold"},
+            {"text": "需同时将此包安装为资源包与数据包", "color": "red"}
+        ],
+        "min_format": 26,
+        "max_format": 9999,
+        "supported_formats": [26, 9999],
+        "pack_format": 26
+    }
+}

@@ -1,0 +1,18 @@
+{
+    "type": "notice",
+    "title": "你没听到音效?",
+    "body": [
+        {
+            "type": "plain_message",
+            "contents": "有2种可能"
+        },
+        {
+            "type": "plain_message",
+            "contents": "1. 你不是那个触发的人 (需要死满5次)"
+        },
+        {
+            "type": "plain_message",
+            "contents": "2. 你没装资源包 请去把本包安装到资源包里 (资源包是什么? 请自己去搜一下谢谢)"
+        }
+    ]
+}
