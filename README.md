@@ -1,5 +1,7 @@
 # DeathMock Datapack
 
+![Icon](./pack.png)
+
 [![Modrinth](https://img.shields.io/badge/Download-Modrinth-00AF5C?logo=modrinth)](https://modrinth.com/datapack/deathmock)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 ![Minecraft](https://img.shields.io/badge/Minecraft-1.20.3%2B-darkgreen.svg)
